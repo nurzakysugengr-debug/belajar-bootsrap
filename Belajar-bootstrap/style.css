@@ -1,0 +1,11 @@
+.tanpa-bootstrap {
+    padding: 3px;
+    color: blanchedalmond;
+    background-color: blueviolet;
+}
+
+.tanpa-bootstrap:hover {
+   transition: all;
+   color: aquamarine;
+   background-color: bisque;
+}
